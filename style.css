@@ -1,0 +1,249 @@
+/* ===== RESET E VARIÁVEIS ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #121214;
+  --surface: #202024;
+  --surface-hover: #29292e;
+  --border: #323238;
+  --text: #e1e1e6;
+  --text-muted: #a8a8b3;
+  --primary: #8257e5;
+  --primary-light: #996dff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+/* ===== APRESENTAÇÃO ===== */
+.hero {
+  padding: 80px 0 64px;
+  text-align: center;
+  background: radial-gradient(circle at top, rgba(130, 87, 229, 0.25), transparent 60%);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--primary);
+  box-shadow: 0 0 40px rgba(130, 87, 229, 0.5);
+}
+
+.welcome {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+}
+
+.welcome strong {
+  color: var(--primary-light);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.about {
+  max-width: 600px;
+  color: var(--text-muted);
+}
+
+/* ===== TAGS / BADGES ===== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border: 1px solid currentColor;
+}
+
+.tags-sm {
+  justify-content: flex-start;
+}
+
+.tags-sm .tag {
+  padding: 2px 10px;
+  font-size: 0.75rem;
+}
+
+.tag-html  { color: #f97316; background: rgba(249, 115, 22, 0.12); }
+.tag-css   { color: #3b82f6; background: rgba(59, 130, 246, 0.12); }
+.tag-js    { color: #facc15; background: rgba(250, 204, 21, 0.12); }
+.tag-git   { color: #f75a68; background: rgba(247, 90, 104, 0.12); }
+.tag-figma { color: #04d361; background: rgba(4, 211, 97, 0.12); }
+
+/* ===== SEÇÕES ===== */
+.section {
+  padding: 64px 0;
+}
+
+.section-title {
+  font-size: 1.75rem;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: var(--primary);
+}
+
+/* ===== SERVIÇOS ===== */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.service {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.service:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+}
+
+.service-icon {
+  font-size: 2rem;
+}
+
+.service h3 {
+  margin: 12px 0 6px;
+}
+
+.service p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ===== PROJETOS ===== */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(130, 87, 229, 0.25);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-body p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ===== CONTATO ===== */
+.contacts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+  font-weight: 700;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.contact:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  transform: scale(1.03);
+}
+
+.contact span {
+  font-size: 1.25rem;
+}
+
+/* ===== RODAPÉ ===== */
+.footer {
+  padding: 32px 0;
+  text-align: center;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+}
